@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Over Ons | Mijn jQuery Opdracht</title>
+    <link rel="stylesheet" href="over.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+<body>
+
+<header>
+
+    <h1>Mijn jQuery Opdracht</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="over.html">Over Ons</a>
+        <a href="diensten.html">Diensten</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<section class="hero small">
+
+    <h2>Over Ons</h2>
+
+    <p>Leer meer over ons bedrijf en onze passie voor webdevelopment.</p>
+
+</section>
+
+<div class="container">
+
+<h2>Wie zijn wij?</h2>
+
+<p>
+Wij zijn een creatief webdevelopmentbedrijf dat zich richt op het bouwen van
+moderne, snelle en gebruiksvriendelijke websites. Door gebruik te maken van
+HTML5, CSS3, JavaScript en jQuery ontwikkelen wij websites die niet alleen
+mooi zijn, maar ook optimaal presteren op alle apparaten.
+</p>
+
+<br>
+
+<p>
+Onze missie is om bedrijven en particulieren te helpen met professionele
+weboplossingen die eenvoudig te beheren zijn en een uitstekende gebruikerservaring
+bieden.
+</p>
+
+<hr>
+
+<h2>Onze Kernwaarden</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>💡 Innovatie</h3>
+
+<p>
+Wij blijven voortdurend nieuwe technieken leren om moderne websites te bouwen.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🤝 Betrouwbaarheid</h3>
+
+<p>
+Afspraken nakomen en kwaliteit leveren staan bij ons centraal.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🚀 Kwaliteit</h3>
+
+<p>
+Elke website wordt zorgvuldig ontwikkeld met oog voor detail.
+</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<h2>Onze cijfers</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h3 class="counter" data-target="250">0</h3>
+<p>Projecten</p>
+</div>
+
+<div class="stat">
+<h3 class="counter" data-target="120">0</h3>
+<p>Tevreden klanten</p>
+</div>
+
+<div class="stat">
+<h3 class="counter" data-target="8">0</h3>
+<p>Jaar ervaring</p>
+</div>
+
+<div class="stat">
+<h3 class="counter" data-target="100">0</h3>
+<p>% Inzet</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Kevin Thoonsen</p>
+
+</footer>
+
+<script>
+
+$(document).ready(function(){
+
+    $(".card").hide().each(function(index){
+        $(this).delay(index*300).fadeIn(800);
+    });
+
+    $(".counter").each(function(){
+
+        let $this = $(this);
+
+        let target = parseInt($this.attr("data-target"));
+
+        $({count:0}).animate({count:target},{
+
+            duration:2000,
+
+            step:function(){
+
+                $this.text(Math.floor(this.count));
+
+            },
+
+            complete:function(){
+
+                $this.text(target);
+
+            }
+
+        });
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

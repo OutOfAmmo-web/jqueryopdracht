@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Mijn jQuery Opdracht</title>
+<link rel="stylesheet" href="portfolio.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<header>
+
+<h1>Mijn jQuery Opdracht</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="over.html">Over Ons</a>
+<a href="diensten.html">Diensten</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Ons Portfolio</h2>
+
+<p>Een selectie van onze recente projecten.</p>
+
+</section>
+
+<div class="container">
+
+<h2 class="section-title">Bekijk onze projecten</h2>
+
+<div class="filters">
+
+<button data-filter="all">Alles</button>
+<button data-filter="website">Websites</button>
+<button data-filter="webshop">Webshops</button>
+<button data-filter="app">Applicaties</button>
+
+</div>
+
+<div class="portfolio">
+
+<div class="item website">
+<img src="https://picsum.photos/500/300?random=1">
+<div class="content">
+<h3>Bedrijfswebsite</h3>
+<p>Een moderne website voor een lokaal bedrijf.</p>
+</div>
+</div>
+
+<div class="item webshop">
+<img src="https://picsum.photos/500/300?random=2">
+<div class="content">
+<h3>Webshop</h3>
+<p>Online winkel met betaalmogelijkheden.</p>
+</div>
+</div>
+
+<div class="item app">
+<img src="https://picsum.photos/500/300?random=3">
+<div class="content">
+<h3>Planning App</h3>
+<p>Een webapplicatie voor planning en beheer.</p>
+</div>
+</div>
+
+<div class="item website">
+<img src="https://picsum.photos/500/300?random=4">
+<div class="content">
+<h3>Restaurant Website</h3>
+<p>Online reserveringssysteem voor een restaurant.</p>
+</div>
+</div>
+
+<div class="item webshop">
+<img src="https://picsum.photos/500/300?random=5">
+<div class="content">
+<h3>Kleding Webshop</h3>
+<p>Responsive webshop voor modeproducten.</p>
+</div>
+</div>
+
+<div class="item app">
+<img src="https://picsum.photos/500/300?random=6">
+<div class="content">
+<h3>Dashboard</h3>
+<p>Administratie- en rapportageomgeving.</p>
+</div>
+</div>
+
+<div class="item website">
+<img src="https://picsum.photos/500/300?random=7">
+<div class="content">
+<h3>Portfolio Website</h3>
+<p>Persoonlijke website voor een fotograaf.</p>
+</div>
+</div>
+
+<div class="item webshop">
+<img src="https://picsum.photos/500/300?random=8">
+<div class="content">
+<h3>Elektronica Shop</h3>
+<p>Complete webshop met productbeheer.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Kevin Thoonsen</p>
+
+</footer>
+
+<script>
+
+$(document).ready(function(){
+
+$(".item").hide().each(function(index){
+    $(this).delay(index*150).fadeIn(500);
+});
+
+$(".filters button").click(function(){
+
+    let filter=$(this).attr("data-filter");
+
+    if(filter=="all"){
+        $(".item").fadeIn();
+    }else{
+        $(".item").hide();
+        $("."+filter).fadeIn();
+    }
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

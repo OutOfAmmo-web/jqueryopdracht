@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    transition:.4s;
+}
+
+header {
+    background: #0077cc;
+    color: white;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.2);
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    flex:1;
+    min-width:250px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+    display:none;
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+button{
+    background:#0077cc;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+.extra{
+    display:none;
+    margin-top:15px;
+}
+
+form{
+    margin-top:50px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+input,textarea{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:20px;
+}
+
+footer{
+    margin-top:50px;
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.dark{
+    background:#1b1b1b;
+    color:white;
+}
+
+.dark .card,
+.dark form{
+    background:#2d2d2d;
+    color:white;
+}
+@media(max-width:768px){
+
+nav a{
+
+display:block;
+margin:10px 0;
+
+}
+
+.hero h2{
+
+font-size:30px;
+
+}
+
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Mijn jQuery Opdracht</title>
+<link rel="stylesheet" href="contact.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<header>
+
+<h1>Mijn jQuery Opdracht</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="over.html">Over Ons</a>
+<a href="diensten.html">Diensten</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Neem Contact Op</h2>
+
+<p>Wij helpen je graag met al je vragen.</p>
+
+</section>
+
+<div class="container">
+
+<div class="contact-grid">
+
+<div class="contact-info">
+
+<h3>Contactgegevens</h3>
+
+<p><strong>📍 Adres:</strong><br>Voorbeeldstraat 10<br>3011 AA Rotterdam</p>
+
+<p><strong>📞 Telefoon:</strong><br>010 - 123 45 67</p>
+
+<p><strong>✉️ E-mail:</strong><br>info@mijnwebsite.nl</p>
+
+<p><strong>🕒 Openingstijden:</strong><br>
+Maandag t/m Vrijdag<br>
+09:00 - 17:00 uur
+</p>
+
+</div>
+
+<div class="contact-form">
+
+<h3>Stuur een bericht</h3>
+
+<form id="contactForm">
+
+<input type="text" id="naam" placeholder="Naam">
+
+<input type="email" id="email" placeholder="E-mailadres">
+
+<textarea id="bericht" rows="6" placeholder="Typ hier je bericht..."></textarea>
+
+<button type="submit">Versturen</button>
+
+<div class="success">
+✅ Bedankt! Je bericht is succesvol verzonden.
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<div class="map">
+
+<h2 style="margin-bottom:20px;color:#0077cc;">Onze Locatie</h2>
+
+<iframe
+src="https://maps.google.com/maps?q=Rotterdam&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Kevin Thoonsen</p>
+
+</footer>
+
+<script>
+
+$(document).ready(function(){
+
+$(".contact-info").hide().fadeIn(1000);
+$(".contact-form").hide().fadeIn(1300);
+
+$("#contactForm").submit(function(e){
+
+e.preventDefault();
+
+if($("#naam").val()=="" ||
+   $("#email").val()=="" ||
+   $("#bericht").val()==""){
+
+alert("Vul alle velden in.");
+
+return;
+
+}
+
+$(".success").slideDown();
+
+this.reset();
+
+setTimeout(function(){
+
+$(".success").slideUp();
+
+},5000);
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diensten | Mijn jQuery Opdracht</title>
+<link rel="stylesheet" href="diensten.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+
+
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h1>Mijn jQuery Opdracht</h1>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="over.html">Over Ons</a>
+<a href="diensten.html">Diensten</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Onze Diensten</h2>
+
+<p>Professionele oplossingen voor iedere website.</p>
+
+</section>
+
+<div class="container">
+
+<h2 class="section-title">Wat wij aanbieden</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🌐 Webdesign</h3>
+
+<p>Moderne websites met een professioneel ontwerp.</p>
+
+<div class="extra">
+
+Wij ontwerpen websites die perfect werken op desktop,
+tablet en smartphone.
+
+</div>
+
+<button class="meer">Lees meer</button>
+
+</div>
+
+<div class="card">
+
+<h3>💻 Webdevelopment</h3>
+
+<p>HTML5, CSS3, JavaScript en jQuery.</p>
+
+<div class="extra">
+
+Wij ontwikkelen snelle websites volgens de nieuwste technieken.
+
+</div>
+
+<button class="meer">Lees meer</button>
+
+</div>
+
+<div class="card">
+
+<h3>📱 Responsive Design</h3>
+
+<p>Perfect zichtbaar op ieder apparaat.</p>
+
+<div class="extra">
+
+Elke website past zich automatisch aan elk schermformaat aan.
+
+</div>
+
+<button class="meer">Lees meer</button>
+
+</div>
+
+<div class="card">
+
+<h3>🔍 SEO</h3>
+
+<p>Beter gevonden worden in Google.</p>
+
+<div class="extra">
+
+Wij optimaliseren uw website voor zoekmachines.
+
+</div>
+
+<button class="meer">Lees meer</button>
+
+</div>
+
+<div class="card">
+
+<h3>⚡ Website Onderhoud</h3>
+
+<p>Veilig en altijd up-to-date.</p>
+
+<div class="extra">
+
+Back-ups, updates en beveiliging worden voor u verzorgd.
+
+</div>
+
+<button class="meer">Lees meer</button>
+
+</div>
+
+<div class="card">
+
+<h3>🛒 Webshops</h3>
+
+<p>Professionele online winkels.</p>
+
+<div class="extra">
+
+Inclusief betaalmogelijkheden en productbeheer.
+
+</div>
+
+<button class="meer">Lees meer</button>
+
+</div>
+
+</div>
+
+<div class="pricing">
+
+<h2 class="section-title">Onze Pakketten</h2>
+
+<table>
+
+<tr>
+
+<th>Pakket</th>
+
+<th>Prijs</th>
+
+<th>Geschikt voor</th>
+
+</tr>
+
+<tr>
+
+<td>Starter</td>
+
+<td>€299</td>
+
+<td>Kleine websites</td>
+
+</tr>
+
+<tr>
+
+<td>Professional</td>
+
+<td>€699</td>
+
+<td>Bedrijven</td>
+
+</tr>
+
+<tr>
+
+<td>Premium</td>
+
+<td>€1299</td>
+
+<td>Webshops & grote projecten</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Kevin Thoonsen</p>
+
+</footer>
+
+<script>
+
+$(document).ready(function(){
+
+$(".card").hide().each(function(index){
+
+$(this).delay(index*250).fadeIn(700);
+
+});
+
+$(".meer").click(function(){
+
+$(this).siblings(".extra").slideToggle();
+
+if($(this).text()=="Lees meer"){
+
+$(this).text("Lees minder");
+
+}
+
+else{
+
+$(this).text("Lees meer");
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
